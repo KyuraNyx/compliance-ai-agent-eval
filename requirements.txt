@@ -1,0 +1,20 @@
+# Core Agent, RAG, API, Evaluation & Testing
+langgraph>=0.2.0
+langchain-core>=0.3.0
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.0.0
+scikit-learn>=1.5.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+python-dotenv>=1.0.0
+pytest>=8.0.0
+httpx>=0.27.0
+nbformat>=5.10.0
+nbconvert>=7.16.0
+ipykernel>=6.29.0
+
+# Optional Free-Tier Live LLM Providers & Tracing (uncomment if running live mode)
+# langchain-google-genai>=2.0.0
+# langchain-groq>=0.2.0
+# langsmith>=0.1.0

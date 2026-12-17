@@ -1,0 +1,50 @@
+{
+  "provider": "offline",
+  "total_scenarios": 20,
+  "passed_scenarios": 18,
+  "failed_scenarios": 2,
+  "overall_accuracy_pct": 90.0,
+  "tool_use_accuracy_pct": 90.0,
+  "hitl_routing_accuracy_pct": 95.0,
+  "answer_accuracy_pct": 95.0,
+  "mean_latency_ms": 16.85,
+  "median_latency_ms": 5.02,
+  "p95_latency_ms": 49.43,
+  "per_category": {
+    "hitl_escalation": {
+      "count": 4,
+      "pass_rate_pct": 100.0,
+      "tool_accuracy_pct": 100.0,
+      "hitl_routing_accuracy_pct": 100.0,
+      "avg_latency_ms": 32.42
+    },
+    "out_of_scope": {
+      "count": 3,
+      "pass_rate_pct": 100.0,
+      "tool_accuracy_pct": 100.0,
+      "hitl_routing_accuracy_pct": 100.0,
+      "avg_latency_ms": 27.01
+    },
+    "policy_rag": {
+      "count": 6,
+      "pass_rate_pct": 66.67,
+      "tool_accuracy_pct": 66.67,
+      "hitl_routing_accuracy_pct": 83.33,
+      "avg_latency_ms": 17.68
+    },
+    "tool_kyc": {
+      "count": 3,
+      "pass_rate_pct": 100.0,
+      "tool_accuracy_pct": 100.0,
+      "hitl_routing_accuracy_pct": 100.0,
+      "avg_latency_ms": 3.08
+    },
+    "tool_math": {
+      "count": 4,
+      "pass_rate_pct": 100.0,
+      "tool_accuracy_pct": 100.0,
+      "hitl_routing_accuracy_pct": 100.0,
+      "avg_latency_ms": 2.72
+    }
+  }
+}
